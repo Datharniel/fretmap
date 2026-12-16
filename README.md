@@ -34,4 +34,10 @@ Everything runs in your browser. The tuner listens to your microphone only while
 
 ## License
 
-[MIT](LICENSE)
+Fretmap is made by Daniel Andrade ([Datharniel](https://github.com/Datharniel)).
+
+It is free for personal and non-commercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE): use it, learn with it, share it and change it, as long as you keep the credit below and don't use it to make money. Schools, charities and other non-commercial organisations may use it too.
+
+Want to use it commercially, for example in a paid app, a product or a paid course? Ask for a commercial licence through [GitHub](https://github.com/Datharniel).
+
+Required Notice: Copyright 2026 Daniel Andrade (Datharniel) (https://github.com/Datharniel/fretmap)
