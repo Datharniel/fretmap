@@ -11,7 +11,7 @@ Free, runs in the browser, works on phone and desktop. No account, no install.
 
 ## What it does
 
-- **Chords**: pick a root and a chord type and see every playable shape in your tuning, with finger numbers, barres and inversions. Tap a shape to hear it.
+- **Chords**: 38 types, from triads and power chords to 6/9, 11ths, 13ths and altered dominants. Pick a root and a chord type and see every playable shape in your tuning, with finger numbers, barres and inversions. Tap a shape to hear it.
 - **Scales**: 17 scales, from pentatonics and the modes to harmonic minor, Phrygian dominant and double harmonic. See them on the whole neck, part of the neck, a single string, CAGED boxes or 3 notes per string.
 - **Arpeggios**: chord tones across the neck, with the scales that fit over each chord.
 - **Name a chord**: tap notes on the fretboard and Fretmap tells you what chord you are holding.
@@ -23,6 +23,10 @@ Free, runs in the browser, works on phone and desktop. No account, no install.
 6, 7, 8 and 9-string guitar and 4, 5 and 6-string bass, with standard, drop and open tunings. Every tuning shows its notes string by string, and you can edit any string and save your own tunings.
 
 Also included: note names or intervals, sharps or flats, and a left-handed view.
+
+## Sound
+
+A recorded acoustic guitar, the same as in [Earmap](https://github.com/Datharniel/eartraining): samples from the University of Iowa Electronic Music Studios, edited by Nicholaus P. Brosowsky (CC BY 3.0). See [sounds/CREDITS.md](sounds/CREDITS.md). If the recordings cannot load, a synthesized string plays instead.
 
 ## Feedback
 
